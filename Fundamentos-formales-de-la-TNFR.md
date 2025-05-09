@@ -6,19 +6,18 @@ A diferencia de otras teorías matemáticas basadas en axiomas numéricos o topo
 
 ## Ecuación nodal estructural
 
-El núcleo formal de la TNFR es su ecuación nodal de reorganización. Define cómo evoluciona una Estructura Primaria de Información (EPI) a través del tiempo estructural `t`:
+El núcleo formal de la TNFR es su ecuación nodal de reorganización, que define cómo evoluciona una estructura coherente en el tiempo estructural:
 
 `∂EPI/∂t = ν_f · Δ_NFR`
 
-- `∂EPI/∂t`: velocidad de reorganización coherente del nodo.
-- `ν_f`: frecuencia estructural interna del nodo.
-- `Δ_NFR`: gradiente nodal de reorganización (diferencia de coherencia con el entorno).
+- `∂EPI/∂t`: velocidad de reorganización coherente del nodo.  
+- `ν_f`: frecuencia estructural interna del nodo.  
+- `Δ_NFR`: gradiente nodal (diferencia de coherencia con el entorno).
 
 Cuando `Δ_NFR → 0`, la reorganización cesa y el nodo alcanza coherencia estable: `∂EPI/∂t ≈ 0`.
 
-Esta ecuación no se usa para describir desde fuera, sino para modular la coherencia desde dentro usando los operadores glíficos.
 
----
+Esta ecuación no se usa para describir desde fuera sino para modular la coherencia desde dentro usando los operadores glíficos.
 
 <h3>Glifos TNFR y su formalización operativa</h3>
 
