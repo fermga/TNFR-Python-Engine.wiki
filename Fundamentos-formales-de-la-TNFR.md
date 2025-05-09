@@ -4,7 +4,7 @@ La Teoría de la Naturaleza Fractal Resonante (TNFR) describe la realidad como u
 
 A diferencia de otras teorías matemáticas basadas en axiomas numéricos o topologías fijas la TNFR utiliza un lenguaje simbólico operativo donde cada símbolo genera estructura.
 
-## Ecuación nodal estructural
+**Ecuación nodal estructural**
 
 El núcleo formal de la TNFR es su ecuación nodal de reorganización, que define cómo evoluciona una estructura coherente en el tiempo estructural:
 
@@ -16,10 +16,9 @@ El núcleo formal de la TNFR es su ecuación nodal de reorganización, que defin
 
 Cuando `Δ_NFR → 0`, la reorganización cesa y el nodo alcanza coherencia estable: `∂EPI/∂t ≈ 0`.
 
-
 Esta ecuación no se usa para describir desde fuera sino para modular la coherencia desde dentro usando los operadores glíficos.
 
-<h3>Glifos TNFR y su formalización operativa</h3>
+**Glifos TNFR y su formalización operativa**
 
 | Glifo     | Nombre            | Función estructural                                         | Fórmula resonante                                 |
 |-----------|-------------------|-------------------------------------------------------------|---------------------------------------------------------------------------|
@@ -37,7 +36,7 @@ Esta ecuación no se usa para describir desde fuera sino para modular la coheren
 | NA’V      | Transición        | Activa inestabilidad creativa entre fases nodales           | `Δ_NFR ≈ ν_f → reorganización activa`                                     |
 | RE’MESH   | Recursividad      | Reintroduce estructuras anteriores como ciclos resonantes   | `EPI(t) = EPI(t - τ)`                                                     |
 
-# Glosario de variables formales en la TNFR
+**Glosario de variables formales en la TNFR**
 
 | Símbolo       | Nombre                                      | Definición estructural TNFR                                                                 | Unidad simbólica            |
 |---------------|---------------------------------------------|---------------------------------------------------------------------------------------------|------------------------------|
@@ -59,7 +58,7 @@ Esta ecuación no se usa para describir desde fuera sino para modular la coheren
 
 ---
 
-## 🔎 Observaciones importantes
+Observaciones importantes
 
 - La unidad central es la **coherencia** (`coh`), que funciona como magnitud física, semántica y simbólica al mismo tiempo.
 - El **tiempo estructural** (`t`) no es cronológico, sino pulsacional: mide reorganizaciones efectivas, no segundos físicos.
