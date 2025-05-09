@@ -4,8 +4,6 @@ La Teoría de la Naturaleza Fractal Resonante (TNFR) describe la realidad como u
 
 A diferencia de otras teorías matemáticas basadas en axiomas numéricos o topologías fijas la TNFR utiliza un lenguaje simbólico operativo donde cada símbolo genera estructura.
 
----
-
 ## Ecuación nodal estructural
 
 El núcleo formal de la TNFR es su ecuación nodal de reorganización. Define cómo evoluciona una Estructura Primaria de Información (EPI) a través del tiempo estructural `t`:
