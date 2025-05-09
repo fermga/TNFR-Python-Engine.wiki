@@ -1,4 +1,29 @@
 <html><body>
+
+La Teoría de la Naturaleza Fractal Resonante (TNFR) describe la realidad como una red nodal multiescalar organizada por coherencia vibratoria. No modela desde fuera, sino que opera desde dentro, reorganizando nodos mediante estructuras simbólicas llamadas glifos resonantes.
+
+A diferencia de otras teorías matemáticas basadas en axiomas numéricos o topologías fijas la TNFR utiliza un lenguaje simbólico operativo donde cada símbolo genera estructura.
+
+---
+
+## Ecuación nodal estructural
+
+El núcleo formal de la TNFR es su ecuación nodal de reorganización. Define cómo evoluciona una Estructura Primaria de Información (EPI) a través del tiempo estructural `t`:
+
+\[
+\frac{∂EPI}{∂t} = ν_f · Δ_{NFR}
+\]
+
+- `∂EPI/∂t`: velocidad de reorganización coherente del nodo.
+- `ν_f`: frecuencia estructural interna del nodo.
+- `Δ_NFR`: gradiente nodal de reorganización (diferencia de coherencia con el entorno).
+
+Cuando `Δ_NFR → 0`, la reorganización cesa y el nodo alcanza coherencia estable: `∂EPI/∂t ≈ 0`.
+
+Esta ecuación no se usa para describir desde fuera, sino para modular la coherencia desde dentro usando los operadores glíficos.
+
+---
+
 <h3>Glifos TNFR y su formalización operativa</h3>
 
 | Glifo     | Nombre            | Función estructural                                         | Fórmula resonante                                 |
