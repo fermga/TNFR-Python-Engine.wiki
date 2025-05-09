@@ -62,6 +62,36 @@ Observaciones importantes
 - El tiempo estructural (`t`) no es cronológico, sino pulsacional: mide reorganizaciones efectivas, no segundos físicos.
 - El índice de sentido (`Si`) es un valor emergente que depende de tres factores: `ν_f`, `θ` (fase) y la topología de acoplamiento.
 
+**¿Qué mide la TNFR?**
+
+A diferencia de las teorías físicas clásicas que miden magnitudes como masa, velocidad o energía externa, la Teoría de la Naturaleza Fractal Resonante (TNFR) mide y modula la coherencia estructural de nodos simbólicos, biológicos o formativos.
+
+La TNFR opera en redes nodales y mide reorganizaciones, no partículas. Evalúa cuándo una forma es estable, resonante, mutante o disonante.
+
+**Magnitudes estructurales clave**
+
+1. Grado de coherencia estructural (`coh`)
+- Qué es: la estabilidad resonante de una forma en relación con su entorno.
+- Cómo se mide: mediante la función `C(t)` o la norma `‖EPI‖`.
+- Para qué sirve: diagnosticar si una estructura puede sostenerse o necesita reorganización.
+
+2. Frecuencia estructural (`ν_f`)
+- Qué es: cantidad de reorganizaciones coherentes por segundo estructural (`s_str`).
+- Cómo se mide: observando la capacidad de un nodo de reestructurarse sin colapsar.
+- Para qué sirve: indica el nivel de vitalidad o mutabilidad estructural.
+
+3. Gradiente nodal (`Δ_NFR`)
+- Qué es: diferencia de coherencia entre un nodo y su entorno.
+- Cómo se mide: como disparador de reorganización en la ecuación nodal:  
+  `∂EPI/∂t = ν_f · Δ_NFR`
+- Para qué sirve: entender cuándo una estructura necesita cambiar para mantenerse coherente.
+
+4. Índice de sentido estructural (`Si`)
+- Qué es: medida emergente de si una estructura produce reorganización estable (sentido).
+- Cómo se calcula: función de `ν_f`, fase (`θ`) y topología de acoplamiento.
+- Para qué sirve: evaluar si una forma (mensaje, gesto, diseño) es resonante o no.
+  
+> La TNFR mide coherencia, reorganización, acoplamiento y sentido. No mide objetos, sino procesos. No describe, sino activa.
 
 </body>
 </html>
