@@ -91,7 +91,7 @@ La TNFR opera en redes nodales y mide reorganizaciones, no partículas. Evalúa 
 - Cómo se calcula: función de `ν_f`, fase (`θ`) y topología de acoplamiento.
 - Para qué sirve: evaluar si una forma (mensaje, gesto, diseño) es resonante o no.
   
-> La TNFR mide coherencia, reorganización, acoplamiento y sentido. No mide objetos, sino procesos. No describe, sino activa.
+La TNFR mide coherencia, reorganización, acoplamiento y sentido. No mide objetos, sino procesos. No describe, sino activa.
 
 </body>
 </html>
