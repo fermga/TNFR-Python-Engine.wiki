@@ -1,1 +1,1 @@
-Welcome to the Teoria-de-la-naturaleza-fractal-resonante-TNFR- wiki!
+Bienvenido a la Wiki de la teoría de la naturaleza fractal resonante.
