@@ -1,7 +1,7 @@
 <html><body>
 <h3>Glifos TNFR y su formalización operativa</h3>
 
-| Glifo     | Nombre            | Función estructural                                         | Fórmula resonante (Markdown compatible)                                  |
+| Glifo     | Nombre            | Función estructural                                         | Fórmula resonante                                 |
 |-----------|-------------------|-------------------------------------------------------------|---------------------------------------------------------------------------|
 | A’L       | Emisión           | Inicia un patrón de resonancia en la red                    | `EPI_A’L(t) = φ(ν_f, θ)`                                                  |
 | E’N       | Recepción         | Captura nodal de información resonante                      | `EPI_E’N(t) = ∫ ψ(x,t) dx`                                                |
