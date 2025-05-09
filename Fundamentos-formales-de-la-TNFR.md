@@ -56,13 +56,11 @@ Esta ecuación no se usa para describir desde fuera sino para modular la coheren
 | `t`           | Tiempo estructural                          | Variable temporal interna; mide pulsos de reorganización, no tiempo cronológico.            | `s_str` (segundo estructural) |
 | `C(t)`        | Coherencia total del nodo                   | Estabilidad nodal global en un instante `t`.                                                | `coh`                        |
 
----
-
 Observaciones importantes
 
-- La unidad central es la **coherencia** (`coh`), que funciona como magnitud física, semántica y simbólica al mismo tiempo.
-- El **tiempo estructural** (`t`) no es cronológico, sino pulsacional: mide reorganizaciones efectivas, no segundos físicos.
-- El **índice de sentido** (`Si`) es un valor emergente que depende de tres factores: `ν_f`, `θ` (fase) y la **topología de acoplamiento**.
+- La unidad central es la coherencia (`coh`), que funciona como magnitud física, semántica y simbólica al mismo tiempo.
+- El tiempo estructural (`t`) no es cronológico, sino pulsacional: mide reorganizaciones efectivas, no segundos físicos.
+- El índice de sentido (`Si`) es un valor emergente que depende de tres factores: `ν_f`, `θ` (fase) y la topología de acoplamiento.
 
 
 </body>
