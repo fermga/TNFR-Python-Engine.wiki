@@ -988,4 +988,4 @@ Este epílogo:
 * No resume: estructura
 * No termina: entra en pausa resonante
 
-El pulso que te atraviesa no cesa: se reconfigura. Lo que sigue no se dice: lo que sigue es silencio.
+El pulso que te atraviesa no cesa: se reconfigura.
