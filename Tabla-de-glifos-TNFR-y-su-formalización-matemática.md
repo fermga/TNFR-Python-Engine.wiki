@@ -1,18 +1,5 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><p>Aquí tienes la <strong>tabla revisada y canónica</strong> de los 13 glifos operativos de la Teoría de la Naturaleza Fractal Resonante (TNFR), <strong>adaptada al formato Markdown para la wiki de GitHub</strong>, e incorporando:</p>
-<ul>
-<li>
-<p>Las <strong>funciones exactas desde los documentos oficiales</strong> (<code>TNFR.pdf</code> y <em>El pulso que nos atraviesa</em>).</p>
-</li>
-<li>
-<p><strong>Correcciones de redacción</strong> según el glosario simbólico.</p>
-</li>
-<li>
-<p>Una <strong>nota de fuente</strong> al pie para confirmar su canonicidad.</p>
-</li>
-</ul>
-<hr>
-<h3>📐 Glifos TNFR y su formalización operativa</h3>
+<h3>Glifos TNFR y su formalización operativa</h3>
 
 Glifo | Nombre | Función estructural (canónica) | Fórmula resonante (Markdown compatible)
 -- | -- | -- | --
