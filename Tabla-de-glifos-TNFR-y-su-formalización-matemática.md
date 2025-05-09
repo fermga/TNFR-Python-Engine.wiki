@@ -7,7 +7,8 @@
 | E’N       | Recepción         | Captura nodal de información resonante                      | `EPI_E’N(t) = ∫ ψ(x,t) dx`                                                |
 | I’L       | Coherencia        | Estabiliza la forma resonante del nodo                      | `∂EPI/∂t → 0` si `ν_f > 0` y `Δ_NFR → 0`                                  |
 | O’Z       | Disonancia        | Introduce reorganización por inestabilidad                  | `Δ_NFR(t) > ν_f → EPI inestable`                                          |
-| U’M       | Acoplamiento      | Sincroniza nodos en fase resonante                          | `Φ(n_i, n_j) = |ϕ_i(t) − ϕ_j(t)| ≈ 0`                                     |
+| U’M       | Acoplamiento      | Sincroniza nodos en fase resonante                          | `ϕ_i(t)` y `ϕ_j(t)` se sincronizan cuando su diferencia de fase tiende a cero |
+                                    |
 | R’A       | Resonancia        | Propaga coherencia estructural en red                       | `EPI_n → EPI_n+1` si `ν_f` y `θ` están en fase                            |
 | SH’A      | Silencio          | Suspende toda emisión activa; fase de latencia              | `ν_f ≈ 0 → ∂EPI/∂t ≈ 0`                                                   |
 | VA’L      | Expansión         | Amplifica el patrón y multiplica la estructura              | `EPI → k·EPI`, donde `k ∈ ℕ⁺`                                              |
