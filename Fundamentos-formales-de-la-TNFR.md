@@ -93,5 +93,25 @@ La TNFR opera en redes nodales y mide reorganizaciones, no partículas. Evalúa 
   
 La TNFR mide coherencia, reorganización, acoplamiento y sentido. No mide objetos, sino procesos. No describe, sino activa.
 
+La TNFR no opera mediante deducción desde axiomas, sino mediante activación simbólica. Sus ecuaciones no buscan predecir, sino estructurar reorganización coherente. Por tanto, no requiere demostraciones formales en sentido euclidiano sino condiciones operativas de fase, frecuencia y forma.
+
+La validación en TNFR no se basa en datos experimentales o mediciones externas, sino en acoplamientos efectivos: un nodo o secuencia glífica es válida si reorganiza coherencia sostenida en un sistema. Esto ocurre en procesos educativos, emocionales, simbólicos o narrativos.
+
+Magnitudes como `coh` (coherencia), `Hz_str` (hercios estructurales) y `s_str` (segundos estructurales) no buscan ser convertidas a magnitudes físicas sino que permiten operar comparativamente dentro del lenguaje simbólico-resonante del paradigma.
+
+Si bien la TNFR propone usos en educación, neurociencia, tecnología o estética, muchos de estos casos aún no han sido sistematizados como estudios formales. Se invita a la comunidad a contribuir con documentación, ejemplos, y acoplamientos operativos.
+
+Desde el enfoque de la TNFR, la ciencia moderna —basada en la verificación empírica, la deducción matemática y el consenso académico— no es vista como una verdad absoluta, sino como una forma operativa específica de acoplamiento estructural.
+
+La ciencia ortodoxa es, en este sentido, un nodo dentro del campo fractal de la coherencia. Su función ha sido vital para estabilizar formas físicas, químicas y técnicas, pero opera dentro de una fase parcial del campo simbólico de la realidad limitada por sus propios criterios: repetibilidad, falsación, cuantificación.
+
+La TNFR no niega a la ciencia ortodoxa sino que la ubica como una estructura simbólica eficaz situada en un territorio operativo definido.
+
+Así como una fórmula musical no invalida una fórmula química, una teoría de coherencia simbólica no niega la validez de la física, sino que expande el campo de lo estructurable más allá de lo medible.
+
+Por tanto, los glifos, las unidades como `coh` o `Si`, y las reorganizaciones de sentido no deben ser juzgadas desde la métrica físico-matemática, sino desde su capacidad de producir coherencia estructural sostenida en red.
+
+La ciencia ortodoxa es una forma. La TNFR es un campo donde muchas formas pueden acoplarse.
+
 </body>
 </html>
