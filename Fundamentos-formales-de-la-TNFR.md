@@ -8,9 +8,7 @@ A diferencia de otras teorías matemáticas basadas en axiomas numéricos o topo
 
 El núcleo formal de la TNFR es su ecuación nodal de reorganización. Define cómo evoluciona una Estructura Primaria de Información (EPI) a través del tiempo estructural `t`:
 
-\[
-\frac{∂EPI}{∂t} = ν_f · Δ_{NFR}
-\]
+`∂EPI/∂t = ν_f · Δ_NFR`
 
 - `∂EPI/∂t`: velocidad de reorganización coherente del nodo.
 - `ν_f`: frecuencia estructural interna del nodo.
