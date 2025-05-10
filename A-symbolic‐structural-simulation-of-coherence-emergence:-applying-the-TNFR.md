@@ -59,8 +59,6 @@ CloudExport[
   "evolucionTNFR.gif"
 ]
 ```
-![Image 1](https://raw.githubusercontent.com/fermga/Teoria-de-la-naturaleza-fractal-resonante-TNFR-/refs/heads/main/evolucionTNFR.gif)
----
 ![enter image description here][1]
 ---
 **4. Interpretation**
