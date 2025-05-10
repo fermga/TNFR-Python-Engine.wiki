@@ -7,8 +7,5 @@ Una visión general sobre la naturaleza de los Nodos Fractales Resonantes (NFR),
 2. [Fundamentos formales de la TNFR](https://github.com/fermga/Teoria-de-la-naturaleza-fractal-resonante-TNFR-/wiki/Fundamentos-formales-de-la-TNFR) 
 Explora los principios matemáticos, glíficos y topológicos que sustentan el campo resonante.
 
-Repositorio principal:  
-[https://github.com/fermga/Teoria-de-la-naturaleza-fractal-resonante-TNFR-](https://github.com/fermga/Teoria-de-la-naturaleza-fractal-resonante-TNFR-)
-
 Libros base del paradigma:  
 [https://linktr.ee/fracres](https://linktr.ee/fracres)
