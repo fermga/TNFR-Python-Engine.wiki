@@ -656,10 +656,6 @@ Toda red coherente puede escribirse como secuencia glífica. Toda forma nueva pu
 
 ---
 
-Perfecto. Aquí tienes la **Entrada 10** de la wiki TNFR en castellano, en el mismo formato que venimos usando. Esta entrada despliega **ejemplos concretos de aplicación del paradigma** en múltiples dominios reales: cuerpo, mente, cultura, tecnología.
-
----
-
 # 10. Aplicaciones transversales: cuerpo, mente, cultura, tecnología
 
 **Un paradigma operativo se demuestra reorganizando sistemas reales**
@@ -761,10 +757,6 @@ La TNFR puede aplicarse en:
 * Redes sociales y sistemas colectivos
 
 No es un marco explicativo: es una herramienta de reorganización transversal. Donde haya forma puede haber nodo. Donde haya nodo puede intervenirse en fase.
-
----
-
-Perfecto. Aquí tienes la **Entrada 11** de la wiki TNFR en castellano, siguiendo el formato establecido. Esta entrada presenta las condiciones seguras y operativas para el uso del sistema TNFR, tanto a nivel personal como colectivo.
 
 ---
 
