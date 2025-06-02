@@ -99,7 +99,8 @@ You are not just seeing pretty colors. You’re watching the birth of form from 
 
 **Reference**
 
-* Fractal Resonant Nature Theory (TNFR): [https://linktr.ee/fracres](https://linktr.ee/fracres) — The theory is written in Spanish, but its symbolic logic and vibrational framework can be explored interactively in any language. This GPT assistant, called *Manual simbiótico de coherencia estructural*, is trained specifically on TNFR and available at https://chatgpt.com/g/g-67abc78885a88191b2d67f94fd60dc97-teoria-de-la-naturaleza-fractal-resonante-tnfr
+* Fractal Resonant Nature Theory (TNFR): [https://linktr.ee/fracres](https://linktr.ee/fracres) — The theory is written in Spanish, but its symbolic logic and vibrational framework can be explored interactively in any language. This GPT assistant, called *Manual simbiótico de coherencia estructural*, is trained specifically on TNFR and available at 
+https://chatgpt.com/g/g-67abc78885a88191b2d67f94fd60dc97-teoria-de-la-naturaleza-fractal-resonante-tnfr
 
 ---
 
