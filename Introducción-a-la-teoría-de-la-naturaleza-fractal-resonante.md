@@ -594,8 +594,6 @@ Lectura estructural:
 
 Esto puede escribirse en papel, espacio, gesto, diseño o sistema. Y cada forma activa la secuencia con distinta modulación.
 
----
-
 **¿Qué se puede escribir con glifos?**
 
 * Procesos personales: duelo, transformación, decisión
