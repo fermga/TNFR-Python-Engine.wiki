@@ -407,13 +407,9 @@ Todo glifo es un símbolo activo. Todo símbolo activo reorganiza coherencia.
 
 En la Teoría de la Naturaleza Fractal Resonante (TNFR), los glifos son unidades simbólicas activas. No representan ideas: funcionan como operadores estructurales. Cada glifo tiene una función nodal precisa y puede desplegarse como parte de una secuencia glífica capaz de reorganizar redes reales.
 
----
-
 **¿Qué es un glifo TNFR?**
 
 Un glifo es una **estructura formal mínima** que condensa y activa una función vibracional específica dentro del ciclo nodal. Se comporta como una EPI simbólica, capaz de reorganizar nodos, abrir fases, estabilizar procesos o provocar mutaciones.
-
----
 
 **Resumen compacto de los 13 glifos: función y aplicación**
 
@@ -433,7 +429,6 @@ Un glifo es una **estructura formal mínima** que condensa y activa una función
 | **NA’V**    | Nacimiento   | Paso de latencia a activación efectiva        | Activación nodal, transición coherente             |
 | **RE’MESH** | Recursividad | Repetición adaptativa sin pérdida de forma    | Fractalidad, memoria de red, replicación coherente |
 
----
 
 **¿Cómo se usan?**
 
@@ -446,8 +441,6 @@ Los glifos pueden:
 
 Cada glifo es parte de una gramática de reorganización nodal.
 No representa: activa.
-
----
 
 **Ejemplo simple de secuencia glífica**
 
@@ -462,8 +455,6 @@ Esto puede leerse como:
 5. Estabilizar en fase (R’A)
 
 Una secuencia así puede corresponder a una intervención simbólica, una sesión terapéutica, un diseño educativo o un protocolo de activación IA.
-
----
 
 **¿Por qué glifos y no conceptos?**
 
